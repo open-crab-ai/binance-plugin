@@ -5,7 +5,7 @@
  * Skills are discovered via OpenCode's native skill tool from the symlinked directory.
  *
  * Installation:
- * git clone https://github.com/open-crab-ai/binance-skills ~/.config/opencode/binance-skills
+ * git clone https://github.com/open-crab-ai/binance-plugin ~/.config/opencode/binance-skills
  * ln -s ~/.config/opencode/binance-skills/.opencode/plugins/binance-skills.js ~/.config/opencode/plugins/binance-skills.js
  * ln -s ~/.config/opencode/binance-skills/skills ~/.config/opencode/skills/binance-skills
  */

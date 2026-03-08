@@ -295,7 +295,7 @@ Yes: `npx binance-trader-cli spot ticker --symbol BTCUSDT`
 | Binance API (Institutional Loan) | https://developers.binance.com/docs/institutional_loan |
 | Apply for API Key | https://www.binance.com/en/my/settings/api-management |
 | Testnet | https://testnet.binance.vision/ |
-| GitHub | https://github.com/open-crab-ai/binance-skills |
+| GitHub | https://github.com/open-crab-ai/binance-plugin |
 
 ## License
 

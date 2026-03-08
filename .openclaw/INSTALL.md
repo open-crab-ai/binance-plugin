@@ -44,7 +44,7 @@ If you prefer to install from source:
 
 ```bash
 # Clone
-git clone https://github.com/open-crab-ai/binance-skills ~/.openclaw/skills/binance-skills
+git clone https://github.com/open-crab-ai/binance-plugin ~/.openclaw/skills/binance-skills
 
 # Install CLI
 npm install -g binance-trader-cli

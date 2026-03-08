@@ -13,7 +13,7 @@ Enable Binance Financial Trading API skills in Codex via native skill discovery.
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/open-crab-ai/binance-skills ~/.codex/binance-skills
+   git clone https://github.com/open-crab-ai/binance-plugin ~/.codex/binance-skills
    ```
 
 2. **Install the CLI:**

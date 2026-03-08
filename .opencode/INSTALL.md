@@ -12,7 +12,7 @@
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/open-crab-ai/binance-skills ~/.config/opencode/binance-skills
+git clone https://github.com/open-crab-ai/binance-plugin ~/.config/opencode/binance-skills
 ```
 
 ### 2. Install the CLI
