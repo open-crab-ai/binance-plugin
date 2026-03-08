@@ -1,0 +1,51 @@
+{
+  "name": "binance-trader-cli",
+  "version": "1.0.1",
+  "description": "Binance API CLI — trade spot, futures, margin, algo from command line. Binance REST API for crypto trading, wallets, convert. 150+ commands.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/open-crab-ai/binance-skills.git",
+    "directory": "cli"
+  },
+  "bugs": "https://github.com/open-crab-ai/binance-skills/issues",
+  "homepage": "https://github.com/open-crab-ai/binance-skills#readme",
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "bin": {
+    "binance": "src/index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "link": "npm link"
+  },
+  "keywords": [
+    "binance",
+    "binance-api",
+    "binance-cli",
+    "crypto",
+    "cryptocurrency",
+    "trading",
+    "trading-bot",
+    "rest-api",
+    "api",
+    "cli",
+    "command-line",
+    "spot",
+    "futures",
+    "margin",
+    "wallet",
+    "algo",
+    "algorithmic-trading"
+  ],
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "commander": "^13.1.0",
+    "dotenv": "^16.4.7"
+  }
+}

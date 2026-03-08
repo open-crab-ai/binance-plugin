@@ -1,0 +1,30 @@
+name: binance-skills
+version: 1.0.0
+schema: v1
+
+context:
+  - provider: file
+    params:
+      files:
+        - AGENTS.md
+        - skills/binance-spot/SKILL.md
+        - skills/binance-futures/SKILL.md
+        - skills/binance-margin/SKILL.md
+        - skills/binance-algo/SKILL.md
+        - skills/binance-wallet/SKILL.md
+        - skills/binance-copy-trading/SKILL.md
+        - skills/binance-convert/SKILL.md
+        - skills/binance-alpha/SKILL.md
+        - skills/binance-institutional-loan/SKILL.md
+
+rules:
+  - >
+    You have access to the `binance` CLI tool wrapping the Binance Financial
+    Trading REST API (9 modules). Install: `npm install -g binance-trader-cli`.
+    Use `binance <module> <command> [options]` to
+    execute operations. Option names match the API docs exactly (--symbol,
+    --side, --type, --quantity). Public endpoints (spot market data, futures
+    market data) need no auth. Private endpoints require BINANCE_API_KEY and
+    BINANCE_SECRET_KEY in .env or environment variables. Use --testnet for
+    testnet trading. Consult skills/binance-<module>/SKILL.md for full
+    parameter references.

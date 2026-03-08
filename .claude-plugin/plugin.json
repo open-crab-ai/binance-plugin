@@ -1,0 +1,22 @@
+{
+  "name": "binance-skills",
+  "version": "1.0.0",
+  "skills": [
+    "./skills/"
+  ],
+  "keywords": [
+    "skills",
+    "binance",
+    "trading",
+    "crypto",
+    "spot",
+    "futures",
+    "margin",
+    "algo",
+    "wallet",
+    "copy-trading",
+    "convert",
+    "alpha",
+    "institutional-loan"
+  ]
+}

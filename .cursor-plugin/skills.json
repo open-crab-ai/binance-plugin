@@ -1,0 +1,52 @@
+{
+  "name": "binance-skills",
+  "version": "1.0.0",
+  "description": "Binance Financial Trading API skills for AI coding assistants",
+  "skills": [
+    {
+      "name": "binance-spot",
+      "path": "skills/binance-spot/SKILL.md",
+      "description": "Spot trading and market data: orders, prices, klines, depth, account"
+    },
+    {
+      "name": "binance-futures",
+      "path": "skills/binance-futures/SKILL.md",
+      "description": "USDS-M Futures: orders, positions, leverage, funding rates, mark price"
+    },
+    {
+      "name": "binance-margin",
+      "path": "skills/binance-margin/SKILL.md",
+      "description": "Margin trading: orders, borrow/repay, interest, liquidation"
+    },
+    {
+      "name": "binance-algo",
+      "path": "skills/binance-algo/SKILL.md",
+      "description": "Algorithmic trading: TWAP and VP orders for spot and futures"
+    },
+    {
+      "name": "binance-wallet",
+      "path": "skills/binance-wallet/SKILL.md",
+      "description": "Wallet: balances, deposits, withdrawals, transfers, dust conversion"
+    },
+    {
+      "name": "binance-copy-trading",
+      "path": "skills/binance-copy-trading/SKILL.md",
+      "description": "Copy trading: lead trader status, symbol whitelist"
+    },
+    {
+      "name": "binance-convert",
+      "path": "skills/binance-convert/SKILL.md",
+      "description": "Convert: flash swap, quotes, limit convert orders"
+    },
+    {
+      "name": "binance-alpha",
+      "path": "skills/binance-alpha/SKILL.md",
+      "description": "Alpha token trading: orders, prices, klines"
+    },
+    {
+      "name": "binance-institutional-loan",
+      "path": "skills/binance-institutional-loan/SKILL.md",
+      "description": "Institutional loans: margin data, repay, LTV adjustment"
+    }
+  ]
+}

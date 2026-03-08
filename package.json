@@ -1,0 +1,47 @@
+{
+  "name": "binance-skills",
+  "version": "1.0.0",
+  "description": "Binance REST API skills for AI coding assistants — complete Financial Trading API covering spot, futures, margin, algo, wallet, copy trading, convert, alpha, and institutional loan",
+  "keywords": [
+    "binance",
+    "binance-api",
+    "binance-cli",
+    "trading",
+    "crypto",
+    "cryptocurrency",
+    "rest-api",
+    "trading-bot",
+    "algorithmic-trading",
+    "spot",
+    "futures",
+    "margin",
+    "algo",
+    "wallet",
+    "convert",
+    "market-data",
+    "claude-code",
+    "cursor",
+    "codex",
+    "ai-assistant",
+    "skills"
+  ],
+  "author": {
+    "name": "binance-skills"
+  },
+  "license": "Apache-2.0",
+  "homepage": "https://developers.binance.com/en/",
+  "files": [
+    "skills/",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "CONVENTIONS.md",
+    ".claude-plugin/",
+    ".cursor-plugin/"
+  ],
+  "scripts": {
+    "postinstall": "echo '\\n binance-skills installed!\\n CLI: npm install -g binance-trader-cli\\n Skills: binance-spot, binance-futures, binance-margin, binance-algo, binance-wallet, binance-copy-trading, binance-convert, binance-alpha, binance-institutional-loan\\n Docs: https://developers.binance.com/en/\\n'"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

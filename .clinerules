@@ -1,0 +1,43 @@
+# Binance Financial Trading API Skills
+
+You have access to the `binance` CLI tool that wraps the Binance Financial Trading REST API (9 modules). Install: `npm install -g binance-trader-cli`.
+
+## Command Format
+
+```
+binance <module> <command> [options]
+```
+
+Option names match the Binance API docs exactly (e.g. `--symbol`, `--side`, `--type`, `--quantity`).
+
+## Modules
+
+- **spot** — Spot orders, market data (tickers, klines, depth, trades), account info (mixed auth)
+- **futures** — USDS-M Futures orders, positions, leverage, funding rates, mark price (mixed auth)
+- **margin** — Margin orders, borrow/repay, interest rates, liquidation records (auth required)
+- **algo** — Algorithmic trading: TWAP and VP orders for spot and futures (auth required)
+- **wallet** — Balances, deposits, withdrawals, transfers, dust conversion (auth required)
+- **copy-trading** — Lead trader status, symbol whitelist (auth required)
+- **convert** — Flash swap: quotes, accept quotes, limit convert orders (mixed auth)
+- **alpha** — Alpha token trading: orders, prices, klines (mixed auth)
+- **institutional-loan** — Institutional loans: margin data, repay, LTV adjustment (auth required)
+
+## Examples
+
+```bash
+binance spot ticker --symbol BTCUSDT
+binance spot klines --symbol BTCUSDT --interval 1h --limit 24
+binance spot account
+binance spot order --symbol BTCUSDT --side BUY --type MARKET --quoteOrderQty 100
+binance futures order --symbol BTCUSDT --side BUY --type MARKET --quantity 0.01
+binance wallet balance
+binance wallet transfer --type MAIN_UMFUTURE --asset USDT --amount 1000
+```
+
+## Authentication
+
+Credentials from `.env` or env vars: `BINANCE_API_KEY`, `BINANCE_SECRET_KEY`. Use `--testnet` for testnet trading.
+
+## Detailed References
+
+Each module has a `SKILL.md` in `skills/binance-<module>/` with full parameter docs. Read the relevant SKILL.md before using a module for the first time.

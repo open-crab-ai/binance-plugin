@@ -1,0 +1,25 @@
+{
+  "name": "binance-skills",
+  "description": "Binance Financial Trading REST API skills — complete trading API for AI coding assistants covering spot, futures, margin, algo, wallet, copy trading, convert, alpha, and institutional loans",
+  "version": "1.0.0",
+  "author": {
+    "name": "binance-skills"
+  },
+  "homepage": "https://developers.binance.com/en/",
+  "license": "Apache-2.0",
+  "keywords": [
+    "binance",
+    "trading",
+    "crypto",
+    "spot",
+    "futures",
+    "margin",
+    "algo",
+    "wallet",
+    "copy-trading",
+    "convert",
+    "alpha",
+    "market-data"
+  ],
+  "skills": ["./skills/"]
+}
